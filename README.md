@@ -1,2 +1,2 @@
 # invensoft
-sistema de gestion y orgsnizacion de inventarios
+sistema de gestion y organizacion de inventarios
